@@ -10,4 +10,4 @@ My script differs slightly from the original provided by the article in 2600 mag
 
 ### Entering a Message to Encrypt
 
-enter detail here
+enter detail here [original article](http://mangstacular.blogspot.com/2012/02/encryption-by-hand.html)
