@@ -6,7 +6,7 @@ This Perl script was originally created to allow easier use of a pencil and pape
 
 ## Details
 
-My script differs slightly from the original provided by the article in 2600 magazine. This was to make handling 0's in an array a bit easier as well as add to the length of the overall message. But let me take some time to explain how this simple encryption works piece by piece for my script.
+My script differs slightly from the original provided by the article in 2600 magazine. This was to make handling 0's in an array a bit easier as well as add to the length of the overall message. But let me take some time to explain how this simple encryption works piece by piece in this script.
 
 ### Entering a Message to Encrypt
 
